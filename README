@@ -1,0 +1,12 @@
+🚀 NewsApp - Live News Aggregator
+A responsive news website built with HTML, CSS, JavaScript using NewsAPI.org. Fetches real-time news with search, categories, and smooth UI.
+
+✨ Features
+✅ Live News Feed - Top headlines from India + global search
+✅ Search Functionality - Search any topic (cricket, tech, politics...)
+✅ Category Navigation - IPL, Finance, Politics (one-click)
+✅ Responsive Design - Mobile + Desktop
+✅ Card Hover Effects - Smooth animations
+✅ Click to Read - Opens full articles in new tab
+✅ Active Nav States - Visual feedback
+✅ Fast Loading - Optimized API calls

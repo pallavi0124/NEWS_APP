@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Channel</title>
+    <link rel="stylesheet" href="newsAPP.css">
+</head>
+<body>
+    <nav>
+        <div class="main-nav container flex">
+            <a href="#" onClick="reload()" class="company-logo">
+                <img src="logo.jpeg" alt="company logo">
+            </a>
+        
+        <div class="nav-links">
+            <ul class="flex">
+                <li class="hover-link nav items" id="ipl" onClick="onNavItemClick('ipl')">IPL</li>
+                <li class="hover-link nav items" id="Finance" onClick="onNavItemClick('Finance')">Finance</li>
+                <li class="hover-link nav items" id="Politics" onClick="onNavItemClick('Politics')">Politics</li>
+        </ul>
+        </div>
+        <div class="search-bar">
+            <input id="search-text" class="news-input" placeholder="e.g. science">
+            <button id="search-button" class="search-button">Search</button>
+        </div>
+       </div> 
+    </nav>
+
+    <main>
+
+         <div class="cards-container container flex" id="cards-container"></div>
+
+    </main>
+        <template id="template-news-card">
+         <div class="card">
+            <div class="card-header">
+                <img src="dummyimage.jpeg" alt="news-image" id="news-img">
+            </div>
+            <div class="card-content">
+                <h3 id="news-title">This is the title</h3>
+                <h6 class="news-source" id="news-source">End Gadget 16/05/2026 </h6>
+                <p class="news-desc" id="news-desc">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eveniet, earum ab. Aspernatur impedit blanditiis asperiores, optio quidem, eos obcaecati modi corporis earum ad magni amet? Soluta odit illum illo corrupti?</p>
+            </div>
+         </div>
+       </template>
+    
+</body>
+<script src="newsAPP.js"></script>
+</html>
